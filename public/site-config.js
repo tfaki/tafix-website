@@ -54,6 +54,12 @@ window.TAFIX_APPS = {
     "privacy": "",
     "terms": ""
   },
+  "mathriddles": {
+    "appStore": "",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.fribbleapp.mathriddles",
+    "privacy": "",
+    "terms": ""
+  },
   "quran": {
     "appStore": "",
     "googlePlay": "https://play.google.com/store/apps/details?id=com.loftymr.quranforwear",
